@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1054158149480",
+    "project_id": "pam-push---mas-tuesta-hellen",
+    "storage_bucket": "pam-push---mas-tuesta-hellen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054158149480:android:4a1f40c9eeab2f3686e8dd",
+        "android_client_info": {
+          "package_name": "com.hellen.avisolaboratorio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCw9OU2nkG0h_qgADJjn2WtLhf3jhAt60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
